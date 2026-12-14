@@ -6,21 +6,21 @@ resource "yandex_vpc_network" "net" {
 
 resource "yandex_vpc_subnet" "net-a" {
   v4_cidr_blocks = ["10.230.1.0/24"]
-  zone           = "ru-central1-a"
+  zone           = var.zone_1
   network_id     = yandex_vpc_network.net.id
   route_table_id = yandex_vpc_route_table.rt.id
 }
 
 resource "yandex_vpc_subnet" "net-b" {
   v4_cidr_blocks = ["10.230.2.0/24"]
-  zone           = "ru-central1-b"
+  zone           = var.zone_2
   network_id     = yandex_vpc_network.net.id
   route_table_id = yandex_vpc_route_table.rt.id
 }
 
 resource "yandex_vpc_subnet" "net-d" {
   v4_cidr_blocks = ["10.230.3.0/24"]
-  zone           = "ru-central1-d"
+  zone           = var.zone_3
   network_id     = yandex_vpc_network.net.id
   route_table_id = yandex_vpc_route_table.rt.id
 }

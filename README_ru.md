@@ -14,7 +14,7 @@ yc config profile activate <your profile>
 ```bash
 make init
 vi variables.tf
-# choose default values for variables
+# укажите зоны доступности в zone_1, zone_2, zone_3 и задайте значения остальных переменных
 make apply
 
 # use output to access publically available first client

@@ -5,6 +5,26 @@ variable "is_ha" {
   default = true
 }
 
+# AVAILABILITY ZONES
+
+variable "zone_1" {
+  type        = string
+  default     = "<зона_доступности_1>"
+  description = "Availability zone for the first segment"
+}
+
+variable "zone_2" {
+  type        = string
+  default     = "<зона_доступности_2>"
+  description = "Availability zone for the second segment"
+}
+
+variable "zone_3" {
+  type        = string
+  default     = "<зона_доступности_3>"
+  description = "Availability zone for the third segment"
+}
+
 # NUMBER OF VM PER ZONE
 
 variable "client_node_per_zone" {
